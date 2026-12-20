@@ -1,4 +1,4 @@
-namespace core;
+namespace collab_notification_core;
 
 import std;
 

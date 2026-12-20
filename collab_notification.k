@@ -1,7 +1,7 @@
 namespace collab_notification;
 
 import std;
-import .internal.core;
+import .internal.collab_notification_core;
 
 struct NotifyDecision {
     ok:      bool = false,
@@ -15,7 +15,7 @@ fn notification_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn should_notify(hour: i64, quiet_start: i64, quiet_end: i64, muted: bool, is_mention: bool) -> NotifyDecision {
-    if !core::valid_hour(hour) || !core::valid_hour(quiet_start) || !core::valid_hour(quiet_end) {
+    if !collab_notification_core::valid_hour(hour) || !collab_notification_core::valid_hour(quiet_start) || !collab_notification_core::valid_hour(quiet_end) {
         return NotifyDecision { ok: false, rc: 1, .. };
     }
     let in_quiet = if quiet_start <= quiet_end {

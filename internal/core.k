@@ -1,0 +1,7 @@
+namespace core;
+
+import std;
+
+fn valid_hour(h: i64) -> bool {
+    return h >= 0 && h <= 23;
+}

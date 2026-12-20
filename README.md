@@ -1,6 +1,6 @@
 # k-collab-notification
 
-K1912 · 通知偏好 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1912 · 通知偏好 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 协作通知偏好路由判定引擎，综合频道静音、免打扰时段与 @提及强制穿透策略决定是否投递通知。
 
@@ -11,7 +11,7 @@ K1912 · 通知偏好 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import collab_notification;`：
 
 ```sh
-k add kense-labs/k-collab-notification --version "^0.1.0"
+k add kense-labs/k-collab-notification --version "^0.1.1"
 k lock
 k audit
 ```
